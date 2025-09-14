@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Search</title>
+   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  
+</head>
+<body class="bg-blue-100">
+  <div>
+    <h1 class="pt-20 font-bold text-3xl text-blue-800 text-center ">🎬🍿🎥 <br> Welcome to Movie Search!</h1>
+    <p class=" pt-3 text-blue-800 text-center" >Your one stop destination for all things movies.</p>
+  </div>
+  <div class="text-center">
+    <input class="py-3 mt-10 mx-auto w-1/2 bg-white rounded-full px-4 shadow" type="text" id="searchInput" placeholder="Search for a movie">
+    <button class="py-3 px-4 bg-blue-300 rounded-full shadow hover:bg-blue-400" onclick="searchMovie()"><i class="fa-solid fa-magnifying-glass"></i>
+    </button>
+  </div>
+
+  <div id="movieDetails" class="mt-6 text-center"></div>
+  <div id="searchedList" class="mt-6 text-center text-blue-800 font-semibold"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
